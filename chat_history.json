@@ -1,0 +1,26 @@
+[
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How can I help you today?"
+  },
+  {
+    "role": "user",
+    "content": "kya hal hai kya hal hai kya hal hai kya hal hai kya hal hai"
+  },
+  {
+    "role": "assistant",
+    "content": "\"Kya hal hai\" is a common Indian phrase that can be translated to \"What's happening?\" or \"What's going on?\" in English. It is often used as an expression of curiosity or interest in what is happening around you."
+  },
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How can I help you today?"
+  }
+]
